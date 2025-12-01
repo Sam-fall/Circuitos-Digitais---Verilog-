@@ -1,0 +1,102 @@
+$date
+	Fri Sep 12 11:18:07 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module mux_tb $end
+$var wire 1 ! y $end
+$var reg 4 " in [3:0] $end
+$var reg 1 # s1 $end
+$var reg 1 $ s2 $end
+$scope module uut $end
+$var wire 4 % in [3:0] $end
+$var wire 1 # s1 $end
+$var wire 1 $ s2 $end
+$var reg 1 ! y $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 %
+0$
+0#
+b0 "
+0!
+$end
+#20
+1!
+b1 "
+b1 %
+#40
+0!
+b10 "
+b10 %
+#60
+b100 "
+b100 %
+#80
+b1000 "
+b1000 %
+#100
+1#
+b0 "
+b0 %
+#120
+b1 "
+b1 %
+#140
+1!
+b10 "
+b10 %
+#160
+0!
+b100 "
+b100 %
+#180
+b1000 "
+b1000 %
+#200
+1$
+0#
+b0 "
+b0 %
+#220
+b1 "
+b1 %
+#240
+b10 "
+b10 %
+#260
+1!
+b100 "
+b100 %
+#280
+0!
+b1000 "
+b1000 %
+#300
+1#
+b0 "
+b0 %
+#320
+b1 "
+b1 %
+#340
+b10 "
+b10 %
+#360
+b100 "
+b100 %
+#380
+1!
+b1000 "
+b1000 %
+#400

@@ -1,0 +1,102 @@
+$date
+	Wed Nov 19 00:16:53 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module ff_jk_tb $end
+$var wire 1 ! Q_ $end
+$var wire 1 " Q $end
+$var reg 1 # CLK $end
+$var reg 1 $ CLR $end
+$var reg 1 % J $end
+$var reg 1 & K $end
+$var reg 1 ' PR $end
+$scope module utt $end
+$var wire 1 # CLK $end
+$var wire 1 $ CLR $end
+$var wire 1 % J $end
+$var wire 1 & K $end
+$var wire 1 ' PR $end
+$var wire 1 ! Q_ $end
+$var reg 1 " Q $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+1'
+0&
+0%
+1$
+0#
+x"
+x!
+$end
+#20
+1!
+0"
+0$
+#40
+1$
+#60
+0!
+1"
+0'
+#80
+1'
+#100
+1#
+#120
+0#
+#140
+1!
+0"
+1#
+1&
+#160
+0#
+#180
+0!
+1"
+1#
+0&
+1%
+#200
+0#
+#220
+1!
+0"
+1#
+1&
+#240
+0#
+#260
+0!
+1"
+1#
+#280
+0#
+#300
+1!
+0"
+1#
+#320
+0#
+#340
+0$
+#360
+1$
+#380
+0!
+1"
+0'
+#400
+1'
+#420

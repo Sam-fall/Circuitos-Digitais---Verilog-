@@ -1,0 +1,48 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "c:\iverilog\lib\ivl\system.vpi";
+:vpi_module "c:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "c:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "c:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "c:\iverilog\lib\ivl\va_math.vpi";
+S_00000210e6ef25e0 .scope module, "mux" "mux" 2 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 4 "in";
+    .port_info 1 /INPUT 1 "s1";
+    .port_info 2 /INPUT 1 "s2";
+    .port_info 3 /OUTPUT 1 "y";
+o00000210e6f27188 .functor BUFZ 1, C4<z>; HiZ drive
+L_00000210e6edaf70 .functor NOT 1, o00000210e6f27188, C4<0>, C4<0>, C4<0>;
+o00000210e6f271e8 .functor BUFZ 1, C4<z>; HiZ drive
+L_00000210e6ef28b0 .functor NOT 1, o00000210e6f271e8, C4<0>, C4<0>, C4<0>;
+L_00000210e6f22da0 .functor AND 1, L_00000210e6f224c0, o00000210e6f27188, o00000210e6f271e8, C4<1>;
+L_00000210e6f22e10 .functor AND 1, L_00000210e6f229c0, o00000210e6f27188, L_00000210e6ef28b0, C4<1>;
+L_00000210e6f22e80 .functor AND 1, L_00000210e6f22420, L_00000210e6edaf70, o00000210e6f271e8, C4<1>;
+L_00000210e6f22ef0 .functor AND 1, L_00000210e6f21fc0, L_00000210e6edaf70, L_00000210e6ef28b0, C4<1>;
+L_00000210e6f22ff0 .functor OR 1, L_00000210e6f22ef0, L_00000210e6f22e80, L_00000210e6f22e10, L_00000210e6f22da0;
+v00000210e6ef2ca0_0 .net *"_ivl_1", 0 0, L_00000210e6f224c0;  1 drivers
+v00000210e6ef2ec0_0 .net *"_ivl_3", 0 0, L_00000210e6f229c0;  1 drivers
+v00000210e6edae30_0 .net *"_ivl_5", 0 0, L_00000210e6f22420;  1 drivers
+v00000210e6edaed0_0 .net *"_ivl_7", 0 0, L_00000210e6f21fc0;  1 drivers
+v00000210e6ef2770_0 .net "and0", 0 0, L_00000210e6f22ef0;  1 drivers
+v00000210e6ef2810_0 .net "and1", 0 0, L_00000210e6f22e80;  1 drivers
+v00000210e6f22600_0 .net "and2", 0 0, L_00000210e6f22e10;  1 drivers
+v00000210e6f22560_0 .net "and3", 0 0, L_00000210e6f22da0;  1 drivers
+o00000210e6f27158 .functor BUFZ 4, C4<zzzz>; HiZ drive
+v00000210e6f22380_0 .net "in", 3 0, o00000210e6f27158;  0 drivers
+v00000210e6f226a0_0 .net "s1", 0 0, o00000210e6f27188;  0 drivers
+v00000210e6f21e80_0 .net "s1_n", 0 0, L_00000210e6edaf70;  1 drivers
+v00000210e6f22ce0_0 .net "s2", 0 0, o00000210e6f271e8;  0 drivers
+v00000210e6f21de0_0 .net "s2_n", 0 0, L_00000210e6ef28b0;  1 drivers
+v00000210e6f22740_0 .net "y", 0 0, L_00000210e6f22ff0;  1 drivers
+L_00000210e6f224c0 .part o00000210e6f27158, 3, 1;
+L_00000210e6f229c0 .part o00000210e6f27158, 2, 1;
+L_00000210e6f22420 .part o00000210e6f27158, 1, 1;
+L_00000210e6f21fc0 .part o00000210e6f27158, 0, 1;
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "mux.v";

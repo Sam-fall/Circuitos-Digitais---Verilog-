@@ -1,0 +1,38 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "c:\iverilog\lib\ivl\system.vpi";
+:vpi_module "c:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "c:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "c:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "c:\iverilog\lib\ivl\va_math.vpi";
+S_000002508e6e6950 .scope module, "exercicio_02" "exercicio_02" 2 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "C";
+    .port_info 3 /OUTPUT 1 "S";
+o000002508e596f88 .functor BUFZ 1, C4<z>; HiZ drive
+L_000002508e6e9320 .functor NOT 1, o000002508e596f88, C4<0>, C4<0>, C4<0>;
+o000002508e596fb8 .functor BUFZ 1, C4<z>; HiZ drive
+L_000002508e594420 .functor NOT 1, o000002508e596fb8, C4<0>, C4<0>, C4<0>;
+o000002508e596fe8 .functor BUFZ 1, C4<z>; HiZ drive
+L_000002508e6ed7b0 .functor AND 1, L_000002508e594420, o000002508e596fe8, C4<1>, C4<1>;
+L_000002508e6ed820 .functor OR 1, o000002508e596fb8, L_000002508e6ed7b0, C4<0>, C4<0>;
+L_000002508e6ed890 .functor AND 1, L_000002508e6e9320, L_000002508e6ed820, C4<1>, C4<1>;
+L_000002508e6ed900 .functor OR 1, o000002508e596f88, L_000002508e6ed890, C4<0>, C4<0>;
+v000002508e6e9280_0 .net "A", 0 0, o000002508e596f88;  0 drivers
+v000002508e6e6ae0_0 .net "B", 0 0, o000002508e596fb8;  0 drivers
+v000002508e6e6b80_0 .net "C", 0 0, o000002508e596fe8;  0 drivers
+v000002508e6e6c20_0 .net "S", 0 0, L_000002508e6ed900;  1 drivers
+v000002508e6e6cc0_0 .net *"_ivl_0", 0 0, L_000002508e6e9320;  1 drivers
+v000002508e6ed530_0 .net *"_ivl_2", 0 0, L_000002508e594420;  1 drivers
+v000002508e6ed5d0_0 .net *"_ivl_4", 0 0, L_000002508e6ed7b0;  1 drivers
+v000002508e6ed670_0 .net *"_ivl_6", 0 0, L_000002508e6ed820;  1 drivers
+v000002508e6ed710_0 .net *"_ivl_8", 0 0, L_000002508e6ed890;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "exercicio_02.v";

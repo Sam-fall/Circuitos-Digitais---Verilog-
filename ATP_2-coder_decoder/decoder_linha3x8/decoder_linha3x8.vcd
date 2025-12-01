@@ -1,0 +1,85 @@
+$date
+	Sat Oct 25 00:19:13 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module decoder_linha3x8_tb $end
+$var wire 8 ! D_tb [7:0] $end
+$var reg 3 " A_tb [2:0] $end
+$var reg 1 # EN_tb $end
+$scope module utt $end
+$var wire 3 $ A [2:0] $end
+$var wire 1 # EN $end
+$var reg 8 % D [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 %
+b0 $
+0#
+b0 "
+b0 !
+$end
+#20
+b101 "
+b101 $
+#40
+b111 "
+b111 $
+#60
+b1 !
+b1 %
+b0 "
+b0 $
+1#
+#80
+b10 !
+b10 %
+b1 "
+b1 $
+#100
+b100 !
+b100 %
+b10 "
+b10 $
+#120
+b1000 !
+b1000 %
+b11 "
+b11 $
+#140
+b10000 !
+b10000 %
+b100 "
+b100 $
+#160
+b100000 !
+b100000 %
+b101 "
+b101 $
+#180
+b1000000 !
+b1000000 %
+b110 "
+b110 $
+#200
+b10000000 !
+b10000000 %
+b111 "
+b111 $
+#220
+b0 !
+b0 %
+b100 "
+b100 $
+0#
+#240

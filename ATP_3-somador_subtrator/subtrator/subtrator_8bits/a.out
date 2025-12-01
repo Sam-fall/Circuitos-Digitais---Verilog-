@@ -1,0 +1,290 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_00000252d0dedfd0 .scope module, "subtrator_8bit_tb" "subtrator_8bit_tb" 2 4;
+ .timescale -12 -12;
+v00000252d0e50710_0 .var "A", 7 0;
+v00000252d0e50b70_0 .var "B", 7 0;
+v00000252d0e50350_0 .net "Cout", 0 0, L_00000252d0e53fc0;  1 drivers
+v00000252d0e50d50_0 .net "S", 7 0, L_00000252d0e50490;  1 drivers
+S_00000252d0dee160 .scope module, "utt" "subtrator_8bit" 2 12, 3 31 0, S_00000252d0dedfd0;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 8 "A";
+    .port_info 1 /INPUT 8 "B";
+    .port_info 2 /OUTPUT 8 "S";
+    .port_info 3 /OUTPUT 1 "Cout";
+v00000252d0e507b0_0 .net "A", 7 0, v00000252d0e50710_0;  1 drivers
+v00000252d0e4fdb0_0 .net "B", 7 0, v00000252d0e50b70_0;  1 drivers
+v00000252d0e4fef0_0 .net "C_internal", 6 0, L_00000252d0e50a30;  1 drivers
+v00000252d0e4ff90_0 .net "Cout", 0 0, L_00000252d0e53fc0;  alias, 1 drivers
+v00000252d0e50c10_0 .net "S", 7 0, L_00000252d0e50490;  alias, 1 drivers
+L_00000252d0e514d0 .part v00000252d0e50710_0, 0, 1;
+L_00000252d0e51a70 .part v00000252d0e50b70_0, 0, 1;
+L_00000252d0e4fd10 .part v00000252d0e50710_0, 1, 1;
+L_00000252d0e50030 .part v00000252d0e50b70_0, 1, 1;
+L_00000252d0e508f0 .part L_00000252d0e50a30, 0, 1;
+L_00000252d0e50210 .part v00000252d0e50710_0, 2, 1;
+L_00000252d0e50e90 .part v00000252d0e50b70_0, 2, 1;
+L_00000252d0e51430 .part L_00000252d0e50a30, 1, 1;
+L_00000252d0e516b0 .part v00000252d0e50710_0, 3, 1;
+L_00000252d0e519d0 .part v00000252d0e50b70_0, 3, 1;
+L_00000252d0e50170 .part L_00000252d0e50a30, 2, 1;
+L_00000252d0e50df0 .part v00000252d0e50710_0, 4, 1;
+L_00000252d0e502b0 .part v00000252d0e50b70_0, 4, 1;
+L_00000252d0e51570 .part L_00000252d0e50a30, 3, 1;
+L_00000252d0e505d0 .part v00000252d0e50710_0, 5, 1;
+L_00000252d0e50850 .part v00000252d0e50b70_0, 5, 1;
+L_00000252d0e51750 .part L_00000252d0e50a30, 4, 1;
+L_00000252d0e50990 .part v00000252d0e50710_0, 6, 1;
+L_00000252d0e50530 .part v00000252d0e50b70_0, 6, 1;
+L_00000252d0e50f30 .part L_00000252d0e50a30, 5, 1;
+LS_00000252d0e50a30_0_0 .concat8 [ 1 1 1 1], L_00000252d0de2820, L_00000252d0de2c10, L_00000252d0e533a0, L_00000252d0e53c60;
+LS_00000252d0e50a30_0_4 .concat8 [ 1 1 1 0], L_00000252d0e52ed0, L_00000252d0e53480, L_00000252d0e52d80;
+L_00000252d0e50a30 .concat8 [ 4 3 0 0], LS_00000252d0e50a30_0_0, LS_00000252d0e50a30_0_4;
+L_00000252d0e4fc70 .part v00000252d0e50710_0, 7, 1;
+L_00000252d0e500d0 .part v00000252d0e50b70_0, 7, 1;
+L_00000252d0e503f0 .part L_00000252d0e50a30, 6, 1;
+LS_00000252d0e50490_0_0 .concat8 [ 1 1 1 1], L_00000252d0de2350, L_00000252d0de2970, L_00000252d0de2ba0, L_00000252d0e53a30;
+LS_00000252d0e50490_0_4 .concat8 [ 1 1 1 1], L_00000252d0e538e0, L_00000252d0e539c0, L_00000252d0e53560, L_00000252d0e52df0;
+L_00000252d0e50490 .concat8 [ 4 4 0 0], LS_00000252d0e50490_0_0, LS_00000252d0e50490_0_4;
+S_00000252d0efe810 .scope module, "fs1" "full_subtrator" 3 47, 3 14 0, S_00000252d0dee160;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "Cin";
+    .port_info 3 /OUTPUT 1 "S";
+    .port_info 4 /OUTPUT 1 "Cout";
+L_00000252d0de2890 .functor XOR 1, L_00000252d0e4fd10, L_00000252d0e50030, C4<0>, C4<0>;
+L_00000252d0de2970 .functor XOR 1, L_00000252d0de2890, L_00000252d0e508f0, C4<0>, C4<0>;
+L_00000252d0de2430 .functor NOT 1, L_00000252d0e4fd10, C4<0>, C4<0>, C4<0>;
+L_00000252d0de2b30 .functor AND 1, L_00000252d0de2430, L_00000252d0e50030, C4<1>, C4<1>;
+L_00000252d0de2900 .functor AND 1, L_00000252d0e50030, L_00000252d0e508f0, C4<1>, C4<1>;
+L_00000252d0de2a50 .functor AND 1, L_00000252d0de2430, L_00000252d0e508f0, C4<1>, C4<1>;
+L_00000252d0de2c10 .functor OR 1, L_00000252d0de2b30, L_00000252d0de2900, L_00000252d0de2a50, C4<0>;
+v00000252d0df43f0_0 .net "A", 0 0, L_00000252d0e4fd10;  1 drivers
+v00000252d0df5250_0 .net "B", 0 0, L_00000252d0e50030;  1 drivers
+v00000252d0df5b10_0 .net "Cin", 0 0, L_00000252d0e508f0;  1 drivers
+v00000252d0df51b0_0 .net "Cout", 0 0, L_00000252d0de2c10;  1 drivers
+v00000252d0df52f0_0 .net "S", 0 0, L_00000252d0de2970;  1 drivers
+v00000252d0df5390_0 .net "w1", 0 0, L_00000252d0de2890;  1 drivers
+v00000252d0df5750_0 .net "w2", 0 0, L_00000252d0de2430;  1 drivers
+v00000252d0df54d0_0 .net "w3", 0 0, L_00000252d0de2b30;  1 drivers
+v00000252d0df5570_0 .net "w4", 0 0, L_00000252d0de2900;  1 drivers
+v00000252d0df56b0_0 .net "w5", 0 0, L_00000252d0de2a50;  1 drivers
+S_00000252d0efe9a0 .scope module, "fs2" "full_subtrator" 3 55, 3 14 0, S_00000252d0dee160;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "Cin";
+    .port_info 3 /OUTPUT 1 "S";
+    .port_info 4 /OUTPUT 1 "Cout";
+L_00000252d0de2580 .functor XOR 1, L_00000252d0e50210, L_00000252d0e50e90, C4<0>, C4<0>;
+L_00000252d0de2ba0 .functor XOR 1, L_00000252d0de2580, L_00000252d0e51430, C4<0>, C4<0>;
+L_00000252d0de2c80 .functor NOT 1, L_00000252d0e50210, C4<0>, C4<0>, C4<0>;
+L_00000252d0de29e0 .functor AND 1, L_00000252d0de2c80, L_00000252d0e50e90, C4<1>, C4<1>;
+L_00000252d0e53250 .functor AND 1, L_00000252d0e50e90, L_00000252d0e51430, C4<1>, C4<1>;
+L_00000252d0e53870 .functor AND 1, L_00000252d0de2c80, L_00000252d0e51430, C4<1>, C4<1>;
+L_00000252d0e533a0 .functor OR 1, L_00000252d0de29e0, L_00000252d0e53250, L_00000252d0e53870, C4<0>;
+v00000252d0de15b0_0 .net "A", 0 0, L_00000252d0e50210;  1 drivers
+v00000252d0de1c90_0 .net "B", 0 0, L_00000252d0e50e90;  1 drivers
+v00000252d0de1650_0 .net "Cin", 0 0, L_00000252d0e51430;  1 drivers
+v00000252d0de1dd0_0 .net "Cout", 0 0, L_00000252d0e533a0;  1 drivers
+v00000252d0de1f10_0 .net "S", 0 0, L_00000252d0de2ba0;  1 drivers
+v00000252d0e4e8e0_0 .net "w1", 0 0, L_00000252d0de2580;  1 drivers
+v00000252d0e4e160_0 .net "w2", 0 0, L_00000252d0de2c80;  1 drivers
+v00000252d0e4ed40_0 .net "w3", 0 0, L_00000252d0de29e0;  1 drivers
+v00000252d0e4fa60_0 .net "w4", 0 0, L_00000252d0e53250;  1 drivers
+v00000252d0e4f240_0 .net "w5", 0 0, L_00000252d0e53870;  1 drivers
+S_00000252d0ef6b30 .scope module, "fs3" "full_subtrator" 3 63, 3 14 0, S_00000252d0dee160;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "Cin";
+    .port_info 3 /OUTPUT 1 "S";
+    .port_info 4 /OUTPUT 1 "Cout";
+L_00000252d0e53950 .functor XOR 1, L_00000252d0e516b0, L_00000252d0e519d0, C4<0>, C4<0>;
+L_00000252d0e53a30 .functor XOR 1, L_00000252d0e53950, L_00000252d0e50170, C4<0>, C4<0>;
+L_00000252d0e536b0 .functor NOT 1, L_00000252d0e516b0, C4<0>, C4<0>, C4<0>;
+L_00000252d0e531e0 .functor AND 1, L_00000252d0e536b0, L_00000252d0e519d0, C4<1>, C4<1>;
+L_00000252d0e52fb0 .functor AND 1, L_00000252d0e519d0, L_00000252d0e50170, C4<1>, C4<1>;
+L_00000252d0e53020 .functor AND 1, L_00000252d0e536b0, L_00000252d0e50170, C4<1>, C4<1>;
+L_00000252d0e53c60 .functor OR 1, L_00000252d0e531e0, L_00000252d0e52fb0, L_00000252d0e53020, C4<0>;
+v00000252d0e4e840_0 .net "A", 0 0, L_00000252d0e516b0;  1 drivers
+v00000252d0e4e200_0 .net "B", 0 0, L_00000252d0e519d0;  1 drivers
+v00000252d0e4e480_0 .net "Cin", 0 0, L_00000252d0e50170;  1 drivers
+v00000252d0e4e520_0 .net "Cout", 0 0, L_00000252d0e53c60;  1 drivers
+v00000252d0e4f600_0 .net "S", 0 0, L_00000252d0e53a30;  1 drivers
+v00000252d0e4ede0_0 .net "w1", 0 0, L_00000252d0e53950;  1 drivers
+v00000252d0e4e7a0_0 .net "w2", 0 0, L_00000252d0e536b0;  1 drivers
+v00000252d0e4e5c0_0 .net "w3", 0 0, L_00000252d0e531e0;  1 drivers
+v00000252d0e4e020_0 .net "w4", 0 0, L_00000252d0e52fb0;  1 drivers
+v00000252d0e4e660_0 .net "w5", 0 0, L_00000252d0e53020;  1 drivers
+S_00000252d0ef6cc0 .scope module, "fs4" "full_subtrator" 3 71, 3 14 0, S_00000252d0dee160;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "Cin";
+    .port_info 3 /OUTPUT 1 "S";
+    .port_info 4 /OUTPUT 1 "Cout";
+L_00000252d0e532c0 .functor XOR 1, L_00000252d0e50df0, L_00000252d0e502b0, C4<0>, C4<0>;
+L_00000252d0e538e0 .functor XOR 1, L_00000252d0e532c0, L_00000252d0e51570, C4<0>, C4<0>;
+L_00000252d0e53640 .functor NOT 1, L_00000252d0e50df0, C4<0>, C4<0>, C4<0>;
+L_00000252d0e52e60 .functor AND 1, L_00000252d0e53640, L_00000252d0e502b0, C4<1>, C4<1>;
+L_00000252d0e53aa0 .functor AND 1, L_00000252d0e502b0, L_00000252d0e51570, C4<1>, C4<1>;
+L_00000252d0e53330 .functor AND 1, L_00000252d0e53640, L_00000252d0e51570, C4<1>, C4<1>;
+L_00000252d0e52ed0 .functor OR 1, L_00000252d0e52e60, L_00000252d0e53aa0, L_00000252d0e53330, C4<0>;
+v00000252d0e4f560_0 .net "A", 0 0, L_00000252d0e50df0;  1 drivers
+v00000252d0e4e2a0_0 .net "B", 0 0, L_00000252d0e502b0;  1 drivers
+v00000252d0e4e700_0 .net "Cin", 0 0, L_00000252d0e51570;  1 drivers
+v00000252d0e4e980_0 .net "Cout", 0 0, L_00000252d0e52ed0;  1 drivers
+v00000252d0e4f2e0_0 .net "S", 0 0, L_00000252d0e538e0;  1 drivers
+v00000252d0e4e0c0_0 .net "w1", 0 0, L_00000252d0e532c0;  1 drivers
+v00000252d0e4ea20_0 .net "w2", 0 0, L_00000252d0e53640;  1 drivers
+v00000252d0e4eac0_0 .net "w3", 0 0, L_00000252d0e52e60;  1 drivers
+v00000252d0e4f1a0_0 .net "w4", 0 0, L_00000252d0e53aa0;  1 drivers
+v00000252d0e4eb60_0 .net "w5", 0 0, L_00000252d0e53330;  1 drivers
+S_00000252d0ef6e50 .scope module, "fs5" "full_subtrator" 3 79, 3 14 0, S_00000252d0dee160;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "Cin";
+    .port_info 3 /OUTPUT 1 "S";
+    .port_info 4 /OUTPUT 1 "Cout";
+L_00000252d0e53720 .functor XOR 1, L_00000252d0e505d0, L_00000252d0e50850, C4<0>, C4<0>;
+L_00000252d0e539c0 .functor XOR 1, L_00000252d0e53720, L_00000252d0e51750, C4<0>, C4<0>;
+L_00000252d0e53790 .functor NOT 1, L_00000252d0e505d0, C4<0>, C4<0>, C4<0>;
+L_00000252d0e53410 .functor AND 1, L_00000252d0e53790, L_00000252d0e50850, C4<1>, C4<1>;
+L_00000252d0e53800 .functor AND 1, L_00000252d0e50850, L_00000252d0e51750, C4<1>, C4<1>;
+L_00000252d0e52f40 .functor AND 1, L_00000252d0e53790, L_00000252d0e51750, C4<1>, C4<1>;
+L_00000252d0e53480 .functor OR 1, L_00000252d0e53410, L_00000252d0e53800, L_00000252d0e52f40, C4<0>;
+v00000252d0e4ec00_0 .net "A", 0 0, L_00000252d0e505d0;  1 drivers
+v00000252d0e4eca0_0 .net "B", 0 0, L_00000252d0e50850;  1 drivers
+v00000252d0e4f880_0 .net "Cin", 0 0, L_00000252d0e51750;  1 drivers
+v00000252d0e4f6a0_0 .net "Cout", 0 0, L_00000252d0e53480;  1 drivers
+v00000252d0e4f380_0 .net "S", 0 0, L_00000252d0e539c0;  1 drivers
+v00000252d0e4ee80_0 .net "w1", 0 0, L_00000252d0e53720;  1 drivers
+v00000252d0e4f420_0 .net "w2", 0 0, L_00000252d0e53790;  1 drivers
+v00000252d0e4e340_0 .net "w3", 0 0, L_00000252d0e53410;  1 drivers
+v00000252d0e4f9c0_0 .net "w4", 0 0, L_00000252d0e53800;  1 drivers
+v00000252d0e4dd00_0 .net "w5", 0 0, L_00000252d0e52f40;  1 drivers
+S_00000252d0df9790 .scope module, "fs6" "full_subtrator" 3 87, 3 14 0, S_00000252d0dee160;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "Cin";
+    .port_info 3 /OUTPUT 1 "S";
+    .port_info 4 /OUTPUT 1 "Cout";
+L_00000252d0e534f0 .functor XOR 1, L_00000252d0e50990, L_00000252d0e50530, C4<0>, C4<0>;
+L_00000252d0e53560 .functor XOR 1, L_00000252d0e534f0, L_00000252d0e50f30, C4<0>, C4<0>;
+L_00000252d0e53b10 .functor NOT 1, L_00000252d0e50990, C4<0>, C4<0>, C4<0>;
+L_00000252d0e53b80 .functor AND 1, L_00000252d0e53b10, L_00000252d0e50530, C4<1>, C4<1>;
+L_00000252d0e53bf0 .functor AND 1, L_00000252d0e50530, L_00000252d0e50f30, C4<1>, C4<1>;
+L_00000252d0e53090 .functor AND 1, L_00000252d0e53b10, L_00000252d0e50f30, C4<1>, C4<1>;
+L_00000252d0e52d80 .functor OR 1, L_00000252d0e53b80, L_00000252d0e53bf0, L_00000252d0e53090, C4<0>;
+v00000252d0e4ef20_0 .net "A", 0 0, L_00000252d0e50990;  1 drivers
+v00000252d0e4efc0_0 .net "B", 0 0, L_00000252d0e50530;  1 drivers
+v00000252d0e4f060_0 .net "Cin", 0 0, L_00000252d0e50f30;  1 drivers
+v00000252d0e4df80_0 .net "Cout", 0 0, L_00000252d0e52d80;  1 drivers
+v00000252d0e4dbc0_0 .net "S", 0 0, L_00000252d0e53560;  1 drivers
+v00000252d0e4f100_0 .net "w1", 0 0, L_00000252d0e534f0;  1 drivers
+v00000252d0e4e3e0_0 .net "w2", 0 0, L_00000252d0e53b10;  1 drivers
+v00000252d0e4f4c0_0 .net "w3", 0 0, L_00000252d0e53b80;  1 drivers
+v00000252d0e4f740_0 .net "w4", 0 0, L_00000252d0e53bf0;  1 drivers
+v00000252d0e4f7e0_0 .net "w5", 0 0, L_00000252d0e53090;  1 drivers
+S_00000252d0df9920 .scope module, "fs7" "full_subtrator" 3 95, 3 14 0, S_00000252d0dee160;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /INPUT 1 "Cin";
+    .port_info 3 /OUTPUT 1 "S";
+    .port_info 4 /OUTPUT 1 "Cout";
+L_00000252d0e535d0 .functor XOR 1, L_00000252d0e4fc70, L_00000252d0e500d0, C4<0>, C4<0>;
+L_00000252d0e52df0 .functor XOR 1, L_00000252d0e535d0, L_00000252d0e503f0, C4<0>, C4<0>;
+L_00000252d0e53100 .functor NOT 1, L_00000252d0e4fc70, C4<0>, C4<0>, C4<0>;
+L_00000252d0e53170 .functor AND 1, L_00000252d0e53100, L_00000252d0e500d0, C4<1>, C4<1>;
+L_00000252d0e53e00 .functor AND 1, L_00000252d0e500d0, L_00000252d0e503f0, C4<1>, C4<1>;
+L_00000252d0e53d90 .functor AND 1, L_00000252d0e53100, L_00000252d0e503f0, C4<1>, C4<1>;
+L_00000252d0e53fc0 .functor OR 1, L_00000252d0e53170, L_00000252d0e53e00, L_00000252d0e53d90, C4<0>;
+v00000252d0e4f920_0 .net "A", 0 0, L_00000252d0e4fc70;  1 drivers
+v00000252d0e4dc60_0 .net "B", 0 0, L_00000252d0e500d0;  1 drivers
+v00000252d0e4dda0_0 .net "Cin", 0 0, L_00000252d0e503f0;  1 drivers
+v00000252d0e4de40_0 .net "Cout", 0 0, L_00000252d0e53fc0;  alias, 1 drivers
+v00000252d0e4dee0_0 .net "S", 0 0, L_00000252d0e52df0;  1 drivers
+v00000252d0e4fe50_0 .net "w1", 0 0, L_00000252d0e535d0;  1 drivers
+v00000252d0e50670_0 .net "w2", 0 0, L_00000252d0e53100;  1 drivers
+v00000252d0e51110_0 .net "w3", 0 0, L_00000252d0e53170;  1 drivers
+v00000252d0e512f0_0 .net "w4", 0 0, L_00000252d0e53e00;  1 drivers
+v00000252d0e4fbd0_0 .net "w5", 0 0, L_00000252d0e53d90;  1 drivers
+S_00000252d0e51b90 .scope module, "hs0" "half_subtrator" 3 40, 3 1 0, S_00000252d0dee160;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "S";
+    .port_info 3 /OUTPUT 1 "C";
+L_00000252d0de2350 .functor XOR 1, L_00000252d0e514d0, L_00000252d0e51a70, C4<0>, C4<0>;
+L_00000252d0de26d0 .functor NOT 1, L_00000252d0e514d0, C4<0>, C4<0>, C4<0>;
+L_00000252d0de2820 .functor AND 1, L_00000252d0de26d0, L_00000252d0e51a70, C4<1>, C4<1>;
+v00000252d0e50cb0_0 .net "A", 0 0, L_00000252d0e514d0;  1 drivers
+v00000252d0e50ad0_0 .net "B", 0 0, L_00000252d0e51a70;  1 drivers
+v00000252d0e51930_0 .net "C", 0 0, L_00000252d0de2820;  1 drivers
+v00000252d0e51610_0 .net "S", 0 0, L_00000252d0de2350;  1 drivers
+v00000252d0e51390_0 .net "w1", 0 0, L_00000252d0de26d0;  1 drivers
+    .scope S_00000252d0dedfd0;
+T_0 ;
+    %vpi_call 2 20 "$dumpfile", "subtrator_8bit.vcd" {0 0 0};
+    %vpi_call 2 21 "$dumpvars", 32'sb00000000000000000000000000000000, S_00000252d0dedfd0 {0 0 0};
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v00000252d0e50710_0, 0, 8;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v00000252d0e50b70_0, 0, 8;
+    %delay 20, 0;
+    %pushi/vec4 5, 0, 8;
+    %store/vec4 v00000252d0e50710_0, 0, 8;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v00000252d0e50b70_0, 0, 8;
+    %delay 20, 0;
+    %pushi/vec4 5, 0, 8;
+    %store/vec4 v00000252d0e50710_0, 0, 8;
+    %pushi/vec4 3, 0, 8;
+    %store/vec4 v00000252d0e50b70_0, 0, 8;
+    %delay 20, 0;
+    %pushi/vec4 10, 0, 8;
+    %store/vec4 v00000252d0e50710_0, 0, 8;
+    %pushi/vec4 20, 0, 8;
+    %store/vec4 v00000252d0e50b70_0, 0, 8;
+    %delay 20, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v00000252d0e50710_0, 0, 8;
+    %pushi/vec4 1, 0, 8;
+    %store/vec4 v00000252d0e50b70_0, 0, 8;
+    %delay 20, 0;
+    %pushi/vec4 255, 0, 8;
+    %store/vec4 v00000252d0e50710_0, 0, 8;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v00000252d0e50b70_0, 0, 8;
+    %delay 20, 0;
+    %pushi/vec4 255, 0, 8;
+    %store/vec4 v00000252d0e50710_0, 0, 8;
+    %pushi/vec4 255, 0, 8;
+    %store/vec4 v00000252d0e50b70_0, 0, 8;
+    %delay 20, 0;
+    %pushi/vec4 100, 0, 8;
+    %store/vec4 v00000252d0e50710_0, 0, 8;
+    %pushi/vec4 101, 0, 8;
+    %store/vec4 v00000252d0e50b70_0, 0, 8;
+    %delay 20, 0;
+    %vpi_call 2 32 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "subtrator_8bits_tb.v";
+    "./subtrator_8bits.v";
